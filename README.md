@@ -62,8 +62,8 @@ Also built: a payment service for a 5-person **Study Abroad AI microservices** s
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DucZaki&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=7ee787&icon_color=6db33f&text_color=c9d1d9" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DucZaki&layout=compact&hide_border=true&bg_color=0d1117&title_color=7ee787&text_color=c9d1d9" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=DucZaki&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=7ee787&icon_color=6db33f&text_color=c9d1d9" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=DucZaki&layout=compact&hide_border=true&bg_color=0d1117&title_color=7ee787&text_color=c9d1d9" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=DucZaki&hide_border=true&background=0d1117&ring=6db33f&fire=ffa657&currStreakLabel=7ee787&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak"/>
 
