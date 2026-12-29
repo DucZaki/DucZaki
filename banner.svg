@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Nguyen Minh Duc - Backend Developer, Java and Spring Boot">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#0b1a14"/>
+      <stop offset="1" stop-color="#101820"/>
+      <animate attributeName="x1" values="0;0.25;0" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.75;1" dur="14s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6db33f"/>
+      <stop offset="0.6" stop-color="#7ee787"/>
+      <stop offset="1" stop-color="#ffa657"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6db33f" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6db33f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#7ee787" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="frame"><rect x="0" y="0" width="1200" height="340" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#dots)"/>
+    <ellipse cx="180" cy="40" rx="380" ry="220" fill="url(#glow)">
+      <animate attributeName="cx" values="180;260;180" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="1080" cy="330" rx="340" ry="200" fill="url(#glow)" opacity="0.7">
+      <animate attributeName="cx" values="1080;990;1080" dur="15s" repeatCount="indefinite"/>
+    </ellipse>
+    <rect x="0" y="336" width="1200" height="4" fill="url(#accent)"/>
+
+    <!-- floating nodes -->
+    <g fill="#7ee787">
+      <circle cx="640" cy="60" r="3" opacity="0.7"><animate attributeName="cy" values="60;46;60" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="700" cy="290" r="2.4" opacity="0.5"><animate attributeName="cy" values="290;304;290" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="90" cy="290" r="2.6" opacity="0.55"><animate attributeName="cy" values="290;276;290" dur="7s" repeatCount="indefinite"/></circle>
+      <circle cx="1140" cy="70" r="2.6" opacity="0.6"><animate attributeName="cy" values="70;84;70" dur="5.5s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- identity -->
+    <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="64" y="86" font-size="17" letter-spacing="4" fill="#7ee787" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">HELLO WORLD, I'M</text>
+      <text x="60" y="146" font-size="58" font-weight="800" fill="#f0f6fc">Nguyen Minh Duc</text>
+      <text x="64" y="192" font-size="27" font-weight="700" fill="url(#accent)">Backend Developer · Java · Spring Boot</text>
+      <text x="64" y="232" font-size="18" fill="#9fb3c8">I build APIs, payment flows and data pipelines</text>
+      <text x="64" y="260" font-size="18" fill="#9fb3c8">that survive real users — from Hanoi, Vietnam.</text>
+      <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14">
+        <rect x="64" y="282" width="196" height="30" rx="15" fill="#6db33f" fill-opacity="0.16" stroke="#6db33f" stroke-opacity="0.55"/>
+        <circle cx="84" cy="297" r="4.5" fill="#7ee787">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+        </circle>
+        <text x="98" y="302" fill="#7ee787">open to backend roles</text>
+      </g>
+    </g>
+
+    <!-- terminal card -->
+    <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+      <rect x="742" y="52" width="394" height="236" rx="14" fill="#0d1117" fill-opacity="0.88" stroke="#30363d"/>
+      <rect x="742" y="52" width="394" height="38" rx="14" fill="#161b22"/>
+      <rect x="742" y="76" width="394" height="14" fill="#161b22"/>
+      <circle cx="768" cy="71" r="6" fill="#ff5f57"/>
+      <circle cx="790" cy="71" r="6" fill="#febc2e"/>
+      <circle cx="812" cy="71" r="6" fill="#28c840"/>
+      <text x="939" y="77" font-size="13" fill="#8b949e" text-anchor="middle">duczaki@hanoi: ~/backend</text>
+      <g font-size="15.5">
+        <text x="766" y="122"><tspan fill="#7ee787">$</tspan><tspan fill="#f0f6fc"> whoami</tspan></text>
+        <text x="766" y="148" fill="#9fb3c8">duc.zaki — final-year SE student</text>
+        <text x="766" y="180"><tspan fill="#7ee787">$</tspan><tspan fill="#f0f6fc"> cat stack.txt</tspan></text>
+        <text x="766" y="206" fill="#9fb3c8">Java 17/21 · Spring Boot · PostgreSQL</text>
+        <text x="766" y="230" fill="#9fb3c8">Docker · Python ETL · REST APIs</text>
+        <text x="766" y="262"><tspan fill="#7ee787">$</tspan><tspan fill="#f0f6fc"> ./ship-it.sh </tspan><tspan fill="#ffa657">--prod</tspan></text>
+        <rect x="972" y="248" width="9" height="17" fill="#7ee787">
+          <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#30363d"/>
+</svg>
